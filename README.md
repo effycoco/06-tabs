@@ -10,7 +10,8 @@ A job information tabs application built with React. The app fetches job data fr
 - Render job information dynamically
 - Display job duties with reusable components
 - Use React Icons for visual elements
-- 
+- Create responsive layouts for different screen sizes
+- Render tabs horizontally on small screens and vertically on larger screens
 ## Built With
 
 * React
@@ -30,6 +31,7 @@ A job information tabs application built with React. The app fetches job data fr
 - Rendering dynamic content based on state
 - Creating reusable components
 - Rendering lists with map() and using stable keys
+- Building responsive layouts with CSS media queries
 
 
 ## Installation
